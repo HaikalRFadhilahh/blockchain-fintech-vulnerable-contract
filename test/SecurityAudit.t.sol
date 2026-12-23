@@ -11,7 +11,7 @@ interface IEscrow {
     function balances(address user) external view returns (uint256);
 }
 
-contract EscrowTest is Test {
+contract SecurityAudit is Test {
     // ===== PILIH TARGET: aktifkan satu baris saja =====
     // string constant TARGET = "VulnerableContract.sol:SimpleEscrow";
     string constant TARGET = "FixedContract.sol:FixedSimpleEscrow";
