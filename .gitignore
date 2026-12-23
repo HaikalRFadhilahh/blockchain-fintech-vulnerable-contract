@@ -1,0 +1,13 @@
+# Hasil build Foundry dan Remix
+out/
+cache/
+artifacts/
+broadcast/
+
+# File lokal Remix
+.deps/
+.states/
+
+# Rahasia (private key, API key RPC)
+.env
+.env.*
